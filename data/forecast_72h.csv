@@ -1,73 +1,73 @@
 predicted_for,predicted_aqi,category
-2026-12-18 14:00:00,71.55,Moderate
-2026-12-18 15:00:00,103.52,Unhealthy for Sensitive Groups
-2026-12-18 16:00:00,73.35,Moderate
-2026-12-18 17:00:00,103.28,Unhealthy for Sensitive Groups
-2026-12-18 18:00:00,73.95,Moderate
-2026-12-18 19:00:00,103.2,Unhealthy for Sensitive Groups
-2026-12-18 20:00:00,74.54,Moderate
-2026-12-18 21:00:00,103.2,Unhealthy for Sensitive Groups
-2026-12-18 22:00:00,75.64,Moderate
-2026-12-18 23:00:00,103.21,Unhealthy for Sensitive Groups
-2026-12-19 00:00:00,76.54,Moderate
-2026-12-19 01:00:00,103.13,Unhealthy for Sensitive Groups
-2026-12-19 02:00:00,78.94,Moderate
-2026-12-19 03:00:00,103.19,Unhealthy for Sensitive Groups
-2026-12-19 04:00:00,80.34,Moderate
-2026-12-19 05:00:00,103.22,Unhealthy for Sensitive Groups
-2026-12-19 06:00:00,81.58,Moderate
-2026-12-19 07:00:00,103.19,Unhealthy for Sensitive Groups
-2026-12-19 08:00:00,82.6,Moderate
-2026-12-19 09:00:00,103.21,Unhealthy for Sensitive Groups
-2026-12-19 10:00:00,83.93,Moderate
-2026-12-19 11:00:00,103.2,Unhealthy for Sensitive Groups
-2026-12-19 12:00:00,84.84,Moderate
-2026-12-19 13:00:00,103.17,Unhealthy for Sensitive Groups
-2026-12-19 14:00:00,85.91,Moderate
-2026-12-19 15:00:00,103.19,Unhealthy for Sensitive Groups
-2026-12-19 16:00:00,87.42,Moderate
-2026-12-19 17:00:00,103.23,Unhealthy for Sensitive Groups
-2026-12-19 18:00:00,88.23,Moderate
-2026-12-19 19:00:00,103.23,Unhealthy for Sensitive Groups
-2026-12-19 20:00:00,89.25,Moderate
-2026-12-19 21:00:00,103.23,Unhealthy for Sensitive Groups
-2026-12-19 22:00:00,90.3,Moderate
-2026-12-19 23:00:00,103.25,Unhealthy for Sensitive Groups
-2026-12-20 00:00:00,91.23,Moderate
-2026-12-20 01:00:00,103.16,Unhealthy for Sensitive Groups
-2026-12-20 02:00:00,92.27,Moderate
-2026-12-20 03:00:00,103.22,Unhealthy for Sensitive Groups
-2026-12-20 04:00:00,93.66,Moderate
-2026-12-20 05:00:00,103.2,Unhealthy for Sensitive Groups
-2026-12-20 06:00:00,94.37,Moderate
-2026-12-20 07:00:00,103.21,Unhealthy for Sensitive Groups
-2026-12-20 08:00:00,94.61,Moderate
-2026-12-20 09:00:00,103.14,Unhealthy for Sensitive Groups
-2026-12-20 10:00:00,94.51,Moderate
-2026-12-20 11:00:00,103.09,Unhealthy for Sensitive Groups
-2026-12-20 12:00:00,94.5,Moderate
-2026-12-20 13:00:00,103.09,Unhealthy for Sensitive Groups
-2026-12-20 14:00:00,94.32,Moderate
-2026-12-20 15:00:00,103.06,Unhealthy for Sensitive Groups
-2026-12-20 16:00:00,94.34,Moderate
-2026-12-20 17:00:00,103.07,Unhealthy for Sensitive Groups
-2026-12-20 18:00:00,94.04,Moderate
-2026-12-20 19:00:00,103.03,Unhealthy for Sensitive Groups
-2026-12-20 20:00:00,93.79,Moderate
-2026-12-20 21:00:00,102.99,Unhealthy for Sensitive Groups
-2026-12-20 22:00:00,93.75,Moderate
-2026-12-20 23:00:00,103.0,Unhealthy for Sensitive Groups
-2026-12-21 00:00:00,93.74,Moderate
-2026-12-21 01:00:00,104.31,Unhealthy for Sensitive Groups
-2026-12-21 02:00:00,93.96,Moderate
-2026-12-21 03:00:00,104.45,Unhealthy for Sensitive Groups
-2026-12-21 04:00:00,93.97,Moderate
-2026-12-21 05:00:00,104.43,Unhealthy for Sensitive Groups
-2026-12-21 06:00:00,93.97,Moderate
-2026-12-21 07:00:00,104.43,Unhealthy for Sensitive Groups
-2026-12-21 08:00:00,93.95,Moderate
-2026-12-21 09:00:00,104.44,Unhealthy for Sensitive Groups
-2026-12-21 10:00:00,93.73,Moderate
-2026-12-21 11:00:00,104.46,Unhealthy for Sensitive Groups
-2026-12-21 12:00:00,93.9,Moderate
-2026-12-21 13:00:00,104.48,Unhealthy for Sensitive Groups
+2026-12-18 20:00:00,71.51,Moderate
+2026-12-18 21:00:00,102.51,Unhealthy for Sensitive Groups
+2026-12-18 22:00:00,73.35,Moderate
+2026-12-18 23:00:00,102.15,Unhealthy for Sensitive Groups
+2026-12-19 00:00:00,73.99,Moderate
+2026-12-19 01:00:00,101.6,Unhealthy for Sensitive Groups
+2026-12-19 02:00:00,74.58,Moderate
+2026-12-19 03:00:00,101.63,Unhealthy for Sensitive Groups
+2026-12-19 04:00:00,75.6,Moderate
+2026-12-19 05:00:00,101.59,Unhealthy for Sensitive Groups
+2026-12-19 06:00:00,76.48,Moderate
+2026-12-19 07:00:00,101.59,Unhealthy for Sensitive Groups
+2026-12-19 08:00:00,76.57,Moderate
+2026-12-19 09:00:00,101.58,Unhealthy for Sensitive Groups
+2026-12-19 10:00:00,78.9,Moderate
+2026-12-19 11:00:00,101.62,Unhealthy for Sensitive Groups
+2026-12-19 12:00:00,80.47,Moderate
+2026-12-19 13:00:00,101.65,Unhealthy for Sensitive Groups
+2026-12-19 14:00:00,81.8,Moderate
+2026-12-19 15:00:00,101.65,Unhealthy for Sensitive Groups
+2026-12-19 16:00:00,82.65,Moderate
+2026-12-19 17:00:00,101.69,Unhealthy for Sensitive Groups
+2026-12-19 18:00:00,83.92,Moderate
+2026-12-19 19:00:00,101.68,Unhealthy for Sensitive Groups
+2026-12-19 20:00:00,84.51,Moderate
+2026-12-19 21:00:00,101.71,Unhealthy for Sensitive Groups
+2026-12-19 22:00:00,86.02,Moderate
+2026-12-19 23:00:00,101.76,Unhealthy for Sensitive Groups
+2026-12-20 00:00:00,87.51,Moderate
+2026-12-20 01:00:00,101.59,Unhealthy for Sensitive Groups
+2026-12-20 02:00:00,89.32,Moderate
+2026-12-20 03:00:00,101.62,Unhealthy for Sensitive Groups
+2026-12-20 04:00:00,90.25,Moderate
+2026-12-20 05:00:00,101.62,Unhealthy for Sensitive Groups
+2026-12-20 06:00:00,91.1,Moderate
+2026-12-20 07:00:00,101.63,Unhealthy for Sensitive Groups
+2026-12-20 08:00:00,92.24,Moderate
+2026-12-20 09:00:00,101.63,Unhealthy for Sensitive Groups
+2026-12-20 10:00:00,93.75,Moderate
+2026-12-20 11:00:00,101.63,Unhealthy for Sensitive Groups
+2026-12-20 12:00:00,94.6,Moderate
+2026-12-20 13:00:00,101.64,Unhealthy for Sensitive Groups
+2026-12-20 14:00:00,94.83,Moderate
+2026-12-20 15:00:00,101.62,Unhealthy for Sensitive Groups
+2026-12-20 16:00:00,94.63,Moderate
+2026-12-20 17:00:00,101.58,Unhealthy for Sensitive Groups
+2026-12-20 18:00:00,94.61,Moderate
+2026-12-20 19:00:00,101.55,Unhealthy for Sensitive Groups
+2026-12-20 20:00:00,94.6,Moderate
+2026-12-20 21:00:00,101.56,Unhealthy for Sensitive Groups
+2026-12-20 22:00:00,94.08,Moderate
+2026-12-20 23:00:00,101.55,Unhealthy for Sensitive Groups
+2026-12-21 00:00:00,93.8,Moderate
+2026-12-21 01:00:00,101.95,Unhealthy for Sensitive Groups
+2026-12-21 02:00:00,93.94,Moderate
+2026-12-21 03:00:00,102.02,Unhealthy for Sensitive Groups
+2026-12-21 04:00:00,94.06,Moderate
+2026-12-21 05:00:00,102.08,Unhealthy for Sensitive Groups
+2026-12-21 06:00:00,94.15,Moderate
+2026-12-21 07:00:00,102.08,Unhealthy for Sensitive Groups
+2026-12-21 08:00:00,94.13,Moderate
+2026-12-21 09:00:00,102.08,Unhealthy for Sensitive Groups
+2026-12-21 10:00:00,94.13,Moderate
+2026-12-21 11:00:00,102.05,Unhealthy for Sensitive Groups
+2026-12-21 12:00:00,93.95,Moderate
+2026-12-21 13:00:00,102.05,Unhealthy for Sensitive Groups
+2026-12-21 14:00:00,93.95,Moderate
+2026-12-21 15:00:00,102.05,Unhealthy for Sensitive Groups
+2026-12-21 16:00:00,93.97,Moderate
+2026-12-21 17:00:00,102.06,Unhealthy for Sensitive Groups
+2026-12-21 18:00:00,94.1,Moderate
+2026-12-21 19:00:00,102.06,Unhealthy for Sensitive Groups
